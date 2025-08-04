@@ -4,6 +4,9 @@ from collections import defaultdict
 from typing import List
 
 # Solutionクラスを定義
+# このクラスは数独の有効性をチェックするメソッドを含む。
+# 数独は9x9のグリッドで、各行、列、3x3のサブボックスに1から9までの数字が重複なく配置される必要があります。
+# 空白セルは"."で表されます。
 class Solution:
     # isValidSudokuメソッドは、数独ボードが有効かどうかを判定します。
     def isValidSudoku(self, board: List[List[str]]) -> bool:

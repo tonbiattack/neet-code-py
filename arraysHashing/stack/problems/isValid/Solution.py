@@ -1,3 +1,10 @@
+# 問題:
+# 与えられた文字列が有効な括弧の組み合わせであるかを判定する問題です。
+# 有効な括弧とは、開き括弧と閉じ括弧が正しく対応しているものを指します。
+# 例えば、"()"、"()[]{}"、"{[()]}" は有効ですが、"(]" や "([)]" は無効です。
+# 解法:
+# スタックを使用して、開き括弧を記録し、閉じ括弧が出現した際に対応する開き括弧がスタックのトップにあるかを確認します。
+# すべての括弧が対応していれば有効と判断します。
 class Solution:
     def isValid(self, s: str) -> bool:
         # スタックの初期化
@@ -28,7 +35,7 @@ class Solution:
 sol = Solution()
 
 # テストケースを定義
-# print(sol.isValid("[]"))        # 出力: True
+print(sol.isValid("[]"))        # 出力: True
 # print(sol.isValid("([{}])"))    # 出力: True
 print(sol.isValid("[(])"))      # 出力: False
 print(sol.isValid("{[()]}"))    # 出力: True

@@ -1,6 +1,12 @@
 from collections import defaultdict
 from typing import List
 
+#問題:
+# 整数のリストから、連続する整数の最長シーケンスの長さを求める問題です。
+# 例えば、[2,20,4,10,3,4,5] の場合、連続するシーケンスは [2, 3, 4, 5] で長さは4です。
+# 解法:
+# 辞書を使って、各整数の連続シーケンスの長さを管理します。
+# 各整数をキーに、その整数を含む連続シーケンスの長さを値として保存します。
 class Solution:
     def longestConsecutive(self, nums: List[int]) -> int:
         # `mp` は、各要素をキーに、連続シーケンスの長さを値に持つ辞書

@@ -1,6 +1,9 @@
 from typing import List
 
-
+# 詳細解説
+# このコードは、与えられた整数のリストとターゲット値に対して、2つの数のインデックスを返す関数です。
+# 具体的には、リスト内の2つの数の合計がターゲット値に等しい場合、その2つの数のインデックスをリストとして返します。
+# もしそのような組み合わせが存在しない場合は、空のリストを返します。
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         prevMap = {}  # val -> index
